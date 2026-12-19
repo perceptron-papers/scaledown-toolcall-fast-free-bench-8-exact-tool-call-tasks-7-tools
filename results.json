@@ -1,0 +1,170 @@
+{
+  "model": "scaledown/toolcall-fast:free",
+  "model_calls": 8,
+  "tasks": [
+    {
+      "task": "weather",
+      "status": 200,
+      "wall_s": 4.378,
+      "want_tool": "get_weather",
+      "got_tool": "get_weather",
+      "want_args": {
+        "city": "Austin",
+        "units": "fahrenheit"
+      },
+      "got_args": {
+        "city": "Austin",
+        "units": "fahrenheit"
+      },
+      "n_tool_calls": 1,
+      "passed": true,
+      "prompt_tokens": 393,
+      "completion_tokens": 128,
+      "content": ""
+    },
+    {
+      "task": "calc",
+      "status": 200,
+      "wall_s": 5.385,
+      "want_tool": "calculate",
+      "got_tool": "calculate",
+      "want_args": {
+        "expression": "(17*24)+9"
+      },
+      "got_args": {
+        "expression": "(17*24)+9"
+      },
+      "n_tool_calls": 1,
+      "passed": true,
+      "prompt_tokens": 444,
+      "completion_tokens": 128,
+      "content": ""
+    },
+    {
+      "task": "search",
+      "status": 200,
+      "wall_s": 1.291,
+      "want_tool": "search_files",
+      "got_tool": "search_files",
+      "want_args": {
+        "pattern": "TODO",
+        "path": "src/"
+      },
+      "got_args": {
+        "pattern": "TODO",
+        "path": "src/"
+      },
+      "n_tool_calls": 1,
+      "passed": true,
+      "prompt_tokens": 397,
+      "completion_tokens": 128,
+      "content": ""
+    },
+    {
+      "task": "read",
+      "status": 200,
+      "wall_s": 3.264,
+      "want_tool": "read_file",
+      "got_tool": "read_file",
+      "want_args": {
+        "path": "config/settings.yaml",
+        "line_start": 40
+      },
+      "got_args": {
+        "path": "config/settings.yaml",
+        "line_start": 40
+      },
+      "n_tool_calls": 1,
+      "passed": true,
+      "prompt_tokens": 433,
+      "completion_tokens": 128,
+      "content": ""
+    },
+    {
+      "task": "event",
+      "status": 200,
+      "wall_s": 6.451,
+      "want_tool": "create_calendar_event",
+      "got_tool": "create_calendar_event",
+      "want_args": {
+        "title": "Deploy review",
+        "date": "2026-12-22",
+        "time": "15:00",
+        "duration_minutes": 30
+      },
+      "got_args": {
+        "title": "Deploy review",
+        "date": "2026-12-22",
+        "time": "15:00",
+        "duration_minutes": 30
+      },
+      "n_tool_calls": 1,
+      "passed": true,
+      "prompt_tokens": 436,
+      "completion_tokens": 128,
+      "content": ""
+    },
+    {
+      "task": "email",
+      "status": 200,
+      "wall_s": 3.017,
+      "want_tool": "send_email",
+      "got_tool": "send_email",
+      "want_args": {
+        "to": "ops@example.com",
+        "subject": "Build failed",
+        "body": "The nightly build failed at step 3."
+      },
+      "got_args": {
+        "to": "ops@example.com",
+        "subject": "Build failed",
+        "body": "The nightly build failed at step 3."
+      },
+      "n_tool_calls": 1,
+      "passed": true,
+      "prompt_tokens": 374,
+      "completion_tokens": 128,
+      "content": ""
+    },
+    {
+      "task": "fx",
+      "status": 200,
+      "wall_s": 1.552,
+      "want_tool": "convert_currency",
+      "got_tool": "convert_currency",
+      "want_args": {
+        "amount": 250,
+        "from_currency": "USD",
+        "to_currency": "EUR"
+      },
+      "got_args": {
+        "amount": 250,
+        "from_currency": "USD",
+        "to_currency": "EUR"
+      },
+      "n_tool_calls": 1,
+      "passed": true,
+      "prompt_tokens": 444,
+      "completion_tokens": 128,
+      "content": ""
+    },
+    {
+      "task": "no_tool",
+      "status": 200,
+      "wall_s": 1.349,
+      "want_tool": null,
+      "got_tool": "calculate",
+      "want_args": {},
+      "got_args": {
+        "expression": "2+2"
+      },
+      "n_tool_calls": 1,
+      "passed": false,
+      "prompt_tokens": 324,
+      "completion_tokens": 128,
+      "content": ""
+    }
+  ],
+  "passed": 7,
+  "attempted": 8
+}
